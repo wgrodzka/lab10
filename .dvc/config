@@ -1,0 +1,5 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = ssh://wgrodzka@ssh.mini.pw.edu.pl:/lab10
+    user = wgrodzka
