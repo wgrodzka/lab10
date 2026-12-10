@@ -1,2 +1,9 @@
 .env
 .dvcignore
+# Ignore everything under data
+data/**
+# Allow DVC metadata
+!data/**/
+!data/**/*.dvc
+!data/**/.gitkeep
+*.cache
